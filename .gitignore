@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Selenium drivers
+chromedriver
+chromedriver.exe
+geckodriver
+msedgedriver*
+
+# Environment files
+.env
+
+# Test reports
+reports/
+*.log
+requirements.txt
+screenimages
